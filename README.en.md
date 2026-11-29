@@ -1,8 +1,8 @@
 **English** | [简体中文](README.md)
 
-# Social Commentary
+# Ramblings & Miscellany
 
-> A look at the things around us that are taken for granted.
+> Everything under the sun.
 
 One volume of [Frostseclusion’s Collected Essays](https://github.com/frostseclusion/essays). Arts criticism lives in [arts-criticism](https://github.com/frostseclusion/arts-criticism).
 
@@ -50,4 +50,4 @@ The two small scripts under `scripts/` are not covered by this license; they are
 
 ## Discussion
 
-Errata, comments, and requests all live in [Discussions](https://github.com/frostseclusion/social-commentary/discussions).
+Errata, comments, and requests all live in [Discussions](https://github.com/frostseclusion/ramblings-miscellany/discussions).

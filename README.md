@@ -1,8 +1,8 @@
 [English](README.en.md) | **简体中文**
 
-# 社会评论
+# 漫谈杂记
 
-> 看看身边那些被当成理所当然的事。
+> 太阳下的所有事情。
 
 “雪蘅的文集”的一个分册。文艺评论在 [arts-criticism](https://github.com/frostseclusion/arts-criticism)，两个分册的汇总在 [essays](https://github.com/frostseclusion/essays)。
 
@@ -50,4 +50,4 @@ _共 1 篇已发布。_
 
 ## 讨论
 
-勘误、留言、想让我写什么，都在 [Discussions](https://github.com/frostseclusion/social-commentary/discussions)。
+勘误、留言、想让我写什么，都在 [Discussions](https://github.com/frostseclusion/ramblings-miscellany/discussions)。

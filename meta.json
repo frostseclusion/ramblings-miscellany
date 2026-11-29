@@ -1,10 +1,10 @@
 {
-  "id": "social-commentary",
-  "name": "社会评论",
-  "repo": "frostseclusion/social-commentary",
+  "id": "ramblings-miscellany",
+  "name": "漫谈杂记",
+  "repo": "frostseclusion/ramblings-miscellany",
   "branch": "main",
   "site": "",
-  "description": "看看身边那些被当成理所当然的事。",
+  "description": "太阳下的所有事情。",
   "license": "CC BY-NC-SA 4.0",
   "started": "2026-01"
 }
