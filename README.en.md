@@ -18,7 +18,9 @@ _one post published._
 
 ## About
 
-Everything that isn’t arts criticism goes here: things I notice in society and in everyday life, plus the occasional thought that doesn’t fit anywhere else.
+This is the Ramblings & Miscellany volume of *Frostseclusion’s Collected Essays*: social observations, casual thoughts, and other pieces that don’t belong to arts criticism.
+
+The posts are Markdown files in [`posts/`](posts/), one per article. The contents above lists them by year; click any title to read it. Each post keeps a permanent URL even if its title or text is revised.
 
 ## License
 
