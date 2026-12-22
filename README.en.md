@@ -18,9 +18,7 @@ _one post published._
 
 ## About
 
-One file per post, and every post keeps a permanent URL: changing a title will not break old links.
-
-The index is not written by hand. After every push, GitHub checks that titles, dates, summaries and images are present and that slugs are unique, then re-sorts the list by date. So entries don’t go missing and the order doesn’t drift.
+Everything that isn’t arts criticism goes here: things I notice in society and in everyday life, plus the occasional thought that doesn’t fit anywhere else.
 
 ## License
 

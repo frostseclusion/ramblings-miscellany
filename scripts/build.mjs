@@ -2,7 +2,7 @@
 /**
  * 文集仓的自检 + 目录生成。
  *
- *   node scripts/build.mjs           # 校验 posts/ 并重写 README.md 的目录块、生成 feed.xml
+ *   node scripts/build.mjs           # 校验 posts/ 并重写两版 README 的目录块
  *   node scripts/build.mjs --check   # 只校验（CI 用；有错则退出码 1）
  *
  * 这个文件在每个文集仓里各有一份，由模板仓（template repository）复制而来。
@@ -18,10 +18,6 @@ const POSTS = path.join(ROOT, 'posts');
 const CHECK_ONLY = process.argv.includes('--check');
 const BEGIN = '<!-- BEGIN:POSTS -->';
 const END = '<!-- END:POSTS -->';
-
-const meta = existsSync(path.join(ROOT, 'meta.json'))
-  ? JSON.parse(await readFile(path.join(ROOT, 'meta.json'), 'utf8'))
-  : {};
 
 // 生成的英文文案也遵守 AP：1–9 拼写、10 及以上用数字
 const numWord = (n) => (n > 0 && n < 10 ? ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][n] : String(n));
@@ -243,42 +239,4 @@ async function writeIndex(file, lang) {
 await writeIndex('README.md', 'zh');
 await writeIndex('README.en.md', 'en');
 
-/* ---------- feed.xml（每刊可独立订阅，这是拆仓的价值之一） ---------- */
-
-const site = meta.site ?? '';
-const itemUrl = (p) =>
-  site ? `${site.replace(/\/$/, '')}/${p.slug}/` : `https://github.com/${meta.repo}/blob/${meta.branch ?? 'main'}/${p.rel}`;
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[c]);
-const items = published
-  .slice(0, 50)
-  .map(
-    (p) => `    <item>
-      <title>${esc(p.title)}</title>
-      <link>${esc(itemUrl(p))}</link>
-      <guid isPermaLink="true">${esc(itemUrl(p))}</guid>
-      <pubDate>${new Date(p.date).toUTCString()}</pubDate>
-      <description>${esc(p.excerpt)}</description>
-    </item>`,
-  )
-  .join('\n');
-// lastBuildDate 用最新文章的日期，而不是"现在"。
-// 用 new Date() 的话每次构建 feed.xml 都会变，CI 就会产生一个空提交。
-const lastBuildLine = published[0]
-  ? `    <lastBuildDate>${new Date(published[0].date).toUTCString()}</lastBuildDate>\n`
-  : '';
-await writeFile(
-  path.join(ROOT, 'feed.xml'),
-  `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>${esc(meta.name ?? '文集')}</title>
-    <link>${esc(site || `https://github.com/${meta.repo ?? ''}`)}</link>
-    <description>${esc(meta.description ?? '')}</description>
-    <language>zh-CN</language>
-${lastBuildLine}${items}
-  </channel>
-</rss>
-`,
-);
-
-console.log(`✓ 已更新 README.md / README.en.md 目录（${published.length} 篇）并生成 feed.xml`);
+console.log(`✓ 已更新 README.md / README.en.md 目录（${published.length} 篇）`);
