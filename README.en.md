@@ -26,6 +26,8 @@ The posts are Markdown files in [`posts/`](posts/), one per article. The content
 
 Articles are licensed under [CC BY-NC-ND 4.0](LICENSE).
 
+If you have a use in mind that isn’t covered by the CC license, please start a discussion under the “授权咨询 / Licensing” category in [Discussions](https://github.com/frostseclusion/ramblings-miscellany/discussions) and explain what you have in mind.
+
 **You are free to:**
 
 - Share — copy and redistribute the material in any medium or format
@@ -47,8 +49,6 @@ Full terms in [LICENSE](LICENSE).
 
 The two small scripts under `scripts/` are not covered by this license; they are MIT-licensed. See [scripts/LICENSE](scripts/LICENSE).
 
-If you have a use in mind that isn’t covered by the CC license, please start a discussion under the “授权咨询 / Licensing” category in [Discussions](https://github.com/frostseclusion/ramblings-miscellany/discussions) and explain what you have in mind.
-
 ## Discussion
 
-Errata, comments, and requests all live in [Discussions](https://github.com/frostseclusion/ramblings-miscellany/discussions).
+Errata, comments, requests, and licensing inquiries all live in [Discussions](https://github.com/frostseclusion/ramblings-miscellany/discussions).
