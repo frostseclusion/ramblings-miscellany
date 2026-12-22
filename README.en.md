@@ -47,6 +47,8 @@ Full terms in [LICENSE](LICENSE).
 
 The two small scripts under `scripts/` are not covered by this license; they are MIT-licensed. See [scripts/LICENSE](scripts/LICENSE).
 
+If you have a use in mind that isn’t covered by the CC license, please start a discussion under the “授权咨询 / Licensing” category in [Discussions](https://github.com/frostseclusion/ramblings-miscellany/discussions) and explain what you have in mind.
+
 ## Discussion
 
 Errata, comments, and requests all live in [Discussions](https://github.com/frostseclusion/ramblings-miscellany/discussions).
