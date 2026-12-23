@@ -26,7 +26,7 @@ _共 1 篇已发布。_
 
 文章按 [CC BY-NC-ND 4.0](LICENSE) 授权。
 
-如有 CC 协议以外的使用需求（商用、翻译、改编等），请发邮件至 [licensing-frostseclusion.divisive471@slmails.com](mailto:licensing-frostseclusion.divisive471@slmails.com)，说明文章标题与用途。此地址为专用于授权咨询的邮箱。也欢迎到 [Discussions](https://github.com/frostseclusion/ramblings-miscellany/discussions) 的「授权咨询 / Licensing」分类公开讨论。
+如有 CC 协议以外的使用需求（商用、翻译、改编等），请发邮件至 [licensing-frostseclusion.divisive471@slmails.com](mailto:licensing-frostseclusion.divisive471@slmails.com)，说明文章标题与用途；具体写法可参考[授权咨询说明与模板](https://github.com/frostseclusion/ramblings-miscellany/discussions/3)。此地址为专用于授权咨询的邮箱。也欢迎到 [Discussions](https://github.com/frostseclusion/ramblings-miscellany/discussions) 的「授权咨询 / Licensing」分类公开讨论。
 
 **您可以自由地：**
 
